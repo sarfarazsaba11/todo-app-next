@@ -1,5 +1,5 @@
 "use client"
-import { div } from 'framer-motion/client';
+
 import { Check, Moon, Plus, Sun, Trash } from 'lucide-react';
 import { useTheme } from 'next-themes';
 import { useState } from 'react'
@@ -79,7 +79,12 @@ const Home = () => {
             <header className='flex justify-between items-center px-4 '>
                 <h1 className='text-3xl text-foreground'>Todo App </h1>
                 <div>
-                    {theme === "dark" ? <Sun /> : <Moon />}
+
+                    <button onClick={() => setTheme(theme == "dark" ? "light" : "dark")}>
+                        {theme === "dark" ? <Sun /> : <Moon />}
+                        <button />
+                    </button>
+
                 </div>
 
             </header>
